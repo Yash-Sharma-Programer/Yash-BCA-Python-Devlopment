@@ -1,0 +1,5 @@
+python is a beginner friendly language
+python is a lame language 
+python is very easy
+with the help of python we can do backend web devlpoment and also we can make ML & AI modles with the help of python
+It is very easy language
